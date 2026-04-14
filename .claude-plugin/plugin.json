@@ -1,0 +1,10 @@
+{
+  "name": "product-context-writer",
+  "description": "Manage project-level memory files that persist product decisions across AI agent sessions. Helps capture the 'why' behind decisions so future agents don't break product intent.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["memory", "context", "decisions", "documentation", "product"],
+  "author": {
+    "name": "Aman Abdyraev"
+  }
+}
